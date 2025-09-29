@@ -1,5 +1,3 @@
-# memory
-
 Memory is much more than an individual recollection : it is a complex phenomenon that traverses bodies, communities, and systems of thought.
 
 It is a social phenomenon: collectively constructed as a weave of narratives, rituals, monuments, and silences that sustain identities and dispute narratives. There it is defined what is remembered, what is forgotten, and who has the power to name the past.
