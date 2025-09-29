@@ -19,3 +19,6 @@ In Pangea, memory is a tectonic plate in motion : it sustains, pushes, and fract
 Like tectonic plates, memories and affects circulate among bodies and territories: they appear in songs, gazes, care, and resistances. They are the sensitive chemistry that unites the individual with the collective, the intimate with the political.
 
 From Pangea, memory and affects are one : they are crack and weave, pain and joy, wound and potency. They constitute the living metabolism that feeds the pluriverse, reminding us that knowledge is not only rational but also sensorial, embodied, and relational.
+
+<a href="https://github.com/marlonbarrios/list_of_applications_UI/blob/mondrian/README.md#list_of_applications_ui" target="_blank">Apps and interfaces of Pangea in Latent Space The Tectonics of Otherness</a>
+
